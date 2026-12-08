@@ -65,7 +65,7 @@ function __wbg_get_imports() {
             const ret = arg0.createElement(getStringFromWasm0(arg1, arg2));
             return ret;
         }, arguments); },
-        __wbg_default_9db6c114d5069878: function() { return handleError(function (arg0) {
+        __wbg_default_7b8af1d253b8b2bc: function() { return handleError(function (arg0) {
             const ret = _default(arg0);
             return ret;
         }, arguments); },
@@ -156,12 +156,12 @@ function __wbg_get_imports() {
             const ret = new Headers();
             return ret;
         }, arguments); },
-        __wbg_new_99be009c2aeb07e3: function() { return handleError(function () {
-            const ret = new TransformStream();
+        __wbg_new_2bb5a5ded8c5e10d: function() { return handleError(function (arg0, arg1) {
+            const ret = new DecompressionStream(getStringFromWasm0(arg0, arg1));
             return ret;
         }, arguments); },
-        __wbg_new_a4132d5c032e00c1: function() { return handleError(function (arg0, arg1) {
-            const ret = new DecompressionStream(getStringFromWasm0(arg0, arg1));
+        __wbg_new_99be009c2aeb07e3: function() { return handleError(function () {
+            const ret = new TransformStream();
             return ret;
         }, arguments); },
         __wbg_new_ba40181b3f24ac80: function(arg0, arg1) {
@@ -224,7 +224,7 @@ function __wbg_get_imports() {
             const ret = arg0.read();
             return ret;
         },
-        __wbg_readable_a00d85c8d65829ad: function(arg0) {
+        __wbg_readable_3e8b882bab5ac989: function(arg0) {
             const ret = arg0.readable;
             return ret;
         },
@@ -310,11 +310,11 @@ function __wbg_get_imports() {
             const ret = arg0.then(arg1);
             return ret;
         },
-        __wbg_writable_9e4740dc4a808f89: function(arg0) {
+        __wbg_writable_958b2603efa5c399: function(arg0) {
             const ret = arg0.writable;
             return ret;
         },
-        __wbg_writable_d6bb194bc359f987: function(arg0) {
+        __wbg_writable_9e4740dc4a808f89: function(arg0) {
             const ret = arg0.writable;
             return ret;
         },
